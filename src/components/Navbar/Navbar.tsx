@@ -2,6 +2,7 @@ import { useState } from "react";
 import { Menu, X } from "lucide-react";
 import logo from "@/assets/images/logo.png"
 import { Link } from "react-router";
+import { ModeToggle } from "../ModeToggle/ModeToggle";
 
 export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
@@ -29,6 +30,8 @@ export default function Navbar() {
                   <li className="text-gray-700 hover:text-green-600 font-medium">Borrow Summery</li>
                </Link>
             </ul>
+
+            <ModeToggle></ModeToggle>
             
           </div>
 
