@@ -1,3 +1,4 @@
+/* eslint-disable @typescript-eslint/no-explicit-any */
 import { Dialog ,  
     DialogTrigger,
   DialogContent,
@@ -63,7 +64,7 @@ export default function BorrowModal({ book }: IProps) {
   return (
     <Dialog open={open} onOpenChange={setOpen}>
       <DialogTrigger asChild>
-        <Button className="bg-green-600 text-white text-right px-4 py-2 rounded-md text-sm hover:bg-green-700 transition cursor-pointer" variant="default">Borrow Book</Button>
+        <Button className="bg-primary/80 hover:bg-primary text-white text-right px-4 py-2 rounded-md text-sm  transition cursor-pointer" variant="default">Borrow Book</Button>
       </DialogTrigger>
       <DialogContent className="sm:max-w-[450px]">
         <DialogHeader>
