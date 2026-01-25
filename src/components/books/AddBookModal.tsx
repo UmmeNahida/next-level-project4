@@ -1,3 +1,4 @@
+/* eslint-disable @typescript-eslint/no-explicit-any */
 import { Button } from "@/components/ui/button";
 import { Dialog, DialogClose, DialogContent, DialogDescription, DialogFooter, DialogTitle, DialogTrigger } from "@/components/ui/dialog";
 import { useCreateBookMutation } from "@/features/api/baseApi";
@@ -52,7 +53,7 @@ const AddBookModal = () => {
 
             <Dialog open={open} onOpenChange={setOpen}>
                 <DialogTrigger asChild>
-                    <Button className="bg-green-600 hover:bg-green-700 text-white hover:text-white mb-4 font-semibold text-lg cursor-pointer" variant="outline">Add Book</Button>
+                    <Button className="bg-primary hover:bg-primary/50 text-primary-foreground hover:text-primary-foreground mb-4 font-semibold text-lg cursor-pointer" variant="outline">Add Book</Button>
                 </DialogTrigger>
 
                 <DialogContent className="max-w-2xl p-6">
